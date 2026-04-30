@@ -1,0 +1,10 @@
+{
+  "name": "@test-evals/cli",
+  "version": "0.1.0",
+  "dependencies": {
+    "@test-evals/db": "workspace:*",
+    "@test-evals/llm": "workspace:*",
+    "@test-evals/shared": "workspace:*",
+    "drizzle-orm": "^0.45.1"
+  }
+}
